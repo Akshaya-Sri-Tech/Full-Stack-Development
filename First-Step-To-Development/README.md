@@ -1,95 +1,118 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>First Step to Development</title>
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            background: #080808;
-            color: #fff;
-            padding: 30px;
-            line-height: 1.6;
-        }
+# 🚀 First Step to Development
 
-        h1, h2 {
-            color: #00BFFF;
-        }
+A beginner-friendly guide to downloading, installing and setting up the essential tools required for web development.
 
-        a {
-            color: #08F7FE;
-        }
+---
 
-        pre {
-            background: #171717;
-            padding: 15px;
-            border-radius: 8px;
-            overflow-x: auto;
-        }
+## 1. Node.js
 
-        code {
-            color: #08F7FE;
-        }
+Node.js is required to run JavaScript outside the browser and manage packages using npm.
 
-        section {
-            margin-bottom: 30px;
-        }
-    </style>
-</head>
-<body>
+**Installation**
 
-    <h1>First Step to Development</h1>
-    <p>Installation and setup of essential development tools.</p>
+- Visit the [official Node.js website](https://nodejs.org/).
+- Download the **LTS version** for Windows.
+- Open the `.msi` installer and follow the setup wizard.
+- Complete the installation using the default settings.
 
-    <section>
-        <h2>1. Node.js</h2>
-        <p>Download the LTS version from
-            <a href="https://nodejs.org/" target="_blank">Node.js</a>
-            and install it.
-        </p>
-        <p>Verify installation:</p>
-        <pre><code>node -v
-npm -v</code></pre>
-    </section>
+**Verify Installation**
 
-    <section>
-        <h2>2. React</h2>
-        <p>Create a React application using Vite:</p>
-        <pre><code>npm create vite@latest my-react-app -- --template react
+Open Command Prompt and execute:
+
+```bash
+node -v
+npm -v
+```
+
+---
+
+## 2. React
+
+React is a JavaScript library used to build interactive user interfaces. I used Vite to create the React project.
+
+**Setup**
+
+```bash
+npm create vite@latest my-react-app -- --template react
 cd my-react-app
 npm install
-npm run dev</code></pre>
-    </section>
+npm run dev
+```
 
-    <section>
-        <h2>3. Angular</h2>
-        <p>Install Angular CLI:</p>
-        <pre><code>npm install -g @angular/cli
+Open the local URL displayed in the terminal to view the application.
+
+---
+
+## 3. Angular
+
+Angular is a TypeScript-based framework used to build dynamic web applications.
+
+**Installation & Setup**
+
+Install Angular CLI globally:
+
+```bash
+npm install -g @angular/cli
+```
+
+Create and run an Angular project:
+
+```bash
 ng new my-angular-app
 cd my-angular-app
-ng serve --open</code></pre>
-    </section>
+ng serve --open
+```
 
-    <section>
-        <h2>4. Express</h2>
-        <p>Create a Node.js project and install Express:</p>
-        <pre><code>mkdir my-express-app
+The application will automatically open in the browser.
+
+---
+
+## 4. Express
+
+Express is a Node.js framework used to build web servers and backend APIs.
+
+**Setup**
+
+Create a project directory:
+
+```bash
+mkdir my-express-app
 cd my-express-app
+```
+
+Initialize the project and install Express:
+
+```bash
 npm init -y
-npm install express</code></pre>
-    </section>
+npm install express
+```
 
-    <section>
-        <h2>5. MongoDB</h2>
-        <p>Download and install
-            <a href="https://www.mongodb.com/try/download/community" target="_blank">
-                MongoDB Community Server
-            </a>.
-        </p>
-        <p>Follow the installer steps, start the MongoDB service and verify:</p>
-        <pre><code>mongosh</code></pre>
-    </section>
+Express is now installed and ready for backend development.
 
-</body>
-</html>
+---
+
+## 5. MongoDB
+
+MongoDB is a NoSQL database used to store application data in flexible, document-based formats.
+
+**Installation**
+
+- Visit the [MongoDB Community Server website](https://www.mongodb.com/try/download/community).
+- Select Windows and the MSI package.
+- Download and run the installer.
+- Choose the Complete installation option.
+- Finish the setup and start the MongoDB service.
+
+**Verify Installation**
+
+Open Command Prompt and execute:
+
+```bash
+mongosh
+```
+
+---
+
+## ✅ Result
+
+Successfully downloaded, installed and configured Node.js, React, Angular, Express and MongoDB, setting up the environment for full-stack web development.
